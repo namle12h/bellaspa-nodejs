@@ -1,0 +1,17 @@
+export const env = {
+  port: Number(process.env.PORT || 8080),
+  nodeEnv: process.env.NODE_ENV || 'development',
+  jwtSecret: process.env.JWT_SECRET || 'change-me',
+  jwtExpiresIn: process.env.JWT_EXPIRES_IN || '2h',
+  frontendUrl: process.env.FRONTEND_URL || 'http://localhost:5173',
+  firebaseProjectId: process.env.FIREBASE_PROJECT_ID || 'authenication-login',
+  firebaseServiceAccountPath: process.env.FIREBASE_SERVICE_ACCOUNT_PATH || './firebase-service-account.json',
+  firebaseWebApiKey: process.env.FIREBASE_WEB_API_KEY || '',
+  cloudinaryCloudName: process.env.CLOUDINARY_CLOUD_NAME || '',
+  cloudinaryApiKey: process.env.CLOUDINARY_API_KEY || '',
+  cloudinaryApiSecret: process.env.CLOUDINARY_API_SECRET || '',
+  vnpayTmnCode: process.env.VNPAY_TMN_CODE || '',
+  vnpayHashSecret: process.env.VNPAY_HASH_SECRET || '',
+  vnpayUrl: process.env.VNPAY_URL || 'https://sandbox.vnpayment.vn/paymentv2/vpcpay.html',
+  vnpayReturnUrl: process.env.VNPAY_RETURN_URL || 'http://localhost:8080/payment-return',
+};
